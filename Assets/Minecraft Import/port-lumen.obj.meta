@@ -152,6 +152,16 @@ ModelImporter:
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
+      name: MWO_spruce_shelf_back
+    second: {fileID: 2100000, guid: dda41161f84c5dc47afe47dbfca0b3d8, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MWO_spruce_shelf_front
+    second: {fileID: 2100000, guid: 7df2bacefe481014b971faa8a1effb92, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
       name: MW_bed_feet_end
     second: {fileID: 2100000, guid: 4b8736b0d5ff20f4ba4e3250176e1683, type: 2}
   - first:
@@ -789,6 +799,11 @@ ModelImporter:
       assembly: UnityEngine.CoreModule
       name: chiseled_bookshelf_empty
     second: {fileID: 2100000, guid: abc52c0ca614a834db882074e8f025da, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: chiseled_bookshelf_occupied
+    second: {fileID: 2100000, guid: a4b90892f1c464848b87b48a3b621e74, type: 2}
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
@@ -1632,6 +1647,11 @@ ModelImporter:
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
+      name: mangrove_trapdoor
+    second: {fileID: 2100000, guid: 9e72db00141624b48b89a8bfec636828, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
       name: melon_side
     second: {fileID: 2100000, guid: fc32cad257c1e484ca78c3e7b77f5cf2, type: 2}
   - first:
@@ -1689,6 +1709,11 @@ ModelImporter:
       assembly: UnityEngine.CoreModule
       name: nether_portal
     second: {fileID: 2100000, guid: 8d5890dd55fe3a24fa8905304e1bf222, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: nether_wart_stage1
+    second: {fileID: 2100000, guid: 63e9d0947e16a69458b06b740f3e6a75, type: 2}
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
@@ -2549,6 +2574,11 @@ ModelImporter:
       assembly: UnityEngine.CoreModule
       name: sunflower_top
     second: {fileID: 2100000, guid: 2c09edda28c7c59478d9bf431b26a004, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: sweet_berry_bush_stage3
+    second: {fileID: 2100000, guid: 7f551f4a10b3404438ff877b53e2391e, type: 2}
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule

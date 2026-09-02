@@ -295,6 +295,7 @@ public static class Globals {
     { "Mangrove_Planks"                 , (true , false) },
     { "Mangrove_Pressure_Plate"         , (true , false) },
     { "Mangrove_Slab"                   , (true , false) },
+    { "Mangrove_Trapdoor"               , (true , true ) },
     { "Melon"                           , (true , false) },
     { "Melon_Stem_age_7"                , (false, true ) },
     { "Moss_Block"                      , (true , false) },
@@ -312,6 +313,7 @@ public static class Globals {
     { "Nether_Brick"                    , (true , false) },
     { "Nether_Brick_Stairs"             , (true , false) },
     { "Nether_Portal"                   , (false, false) },
+    { "Nether_Wart"                     , (false, true ) },
     // Name                                coll   cut
     { "Note_Block"                      , (true , false) },
     { "Oak_Door"                        , (false, true ) }, // Add collider after I have a way to open
@@ -480,6 +482,7 @@ public static class Globals {
     { "Spruce_Log"                      , (true , false) },
     { "Spruce_Pressure_Plate"           , (false, false) },
     { "Spruce_Sapling"                  , (false, true ) },
+    { "Spruce_Shelf"                    , (true , false) },
     { "Spruce_Sign"                     , (false, false) },
     { "Spruce_Slab"                     , (true , false) },
     { "Spruce_Stairs"                   , (true , false) },
@@ -508,6 +511,7 @@ public static class Globals {
     { "Stripped_Oak_Log"                , (true , false) },
     { "Stripped_Spruce_Log"             , (true , false) },
     { "Sugar_Cane"                      , (false, true ) },
+    { "Sweet_Berry_Bush"                , (false, true ) },
     // Name                                coll   cut
     { "Sunflower"                       , (false, true ) },
     { "Tall_Grass"                      , (false, true ) },
