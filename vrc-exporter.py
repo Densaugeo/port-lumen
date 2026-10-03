@@ -153,7 +153,8 @@ class ChiselShelf:
             entity['z'].value)
         
         block = rb.get_block(coord.x, coord.y, coord.z)
-        facing = Facing.from_nbt(block.properties['facing'])
+        facing = Facing.from_nbt(block.properties.get('facing',
+            nbt.nbt.TAG_String('north')))
         
         result = cls(coord, facing)
         
@@ -162,6 +163,42 @@ class ChiselShelf:
                 result.books.append(WrittenBook.from_nbt(item))
         
         return result
+
+#################################
+# Monkeypatch for anvil-parser2 #
+#################################
+
+# Minecraft 26.3 added 3 new formats for storing a block's name. The old format
+# still appears in blocks that haven't been loaded since the update, for a total
+# of 4 possible formats
+@classmethod
+def anvil_Block_from_palette_override(cls,
+tag: nbt.TAG_Compound | nbt.TAG_String):
+    # After 26.3 section palettes in which all blocks are in default state now
+    # use plain string tags instead of compound tags
+    if type(tag) == nbt.nbt.TAG_String:
+        return cls.from_name(tag.value)
+    
+    # After 26.3 block which are in default state but not in a plain string
+    # section use "" inseat of "Name" and omit "Properties"
+    if '' in tag:
+        return cls.from_name(tag[''].value)
+    
+    # After 26.3 block which are not in default state use "id" instead of "Name"
+    # and "properties" instead of "Properties"
+    if 'id' in tag:
+        return cls.from_name(tag['id'].value,
+            properties=dict(tag.get('properties', dict())))
+    
+    # Pre-26.3 format
+    if 'Name' in tag:
+        return cls.from_name(tag['Name'].value,
+            properties=dict(tag.get('Properties', dict())))
+    
+    raise NotImplementedError('Block format not recognized - did Minecraft add '
+        'a new one?')
+
+anvil.Block.from_palette = anvil_Block_from_palette_override
 
 ##########
 # Config #
@@ -191,15 +228,6 @@ export_area = ExportArea(
 ##############
 # Key Inputs #
 ##############
-
-OLD_OVERWORLD = pathlib.Path('/projects/Port Lumen download for testing') \
-    / 'port-lumen.den-antares.com:33580' / 'port-lumen' / 'region'
-
-NEW_OVERWORLD = pathlib.Path('/projects/Port Lumen download for testing 2') \
-    / 'port-lumen.den-antares.com:33580' / 'port-lumen' \
-    / 'dimensions' / 'minecraft' / 'overworld' / 'region'
-
-#REGION_PATH = OLD_OVERWORLD
 
 print()
 
@@ -252,7 +280,8 @@ for cx in range(X_MIN//16, X_MAX//16 + 1):
             search = False
             
             for block_tag in section['block_states']['palette']:
-                if block_tag['Name'].value == 'minecraft:bubble_column':
+                block = anvil.Block.from_palette(block_tag)
+                if block.name() == 'minecraft:bubble_column':
                     search = True
             
             if search:
@@ -267,6 +296,7 @@ for cx in range(X_MIN//16, X_MAX//16 + 1):
                             block = chunk.get_block(x, y, z, section)
                             
                             if block.name() == 'minecraft:bubble_column' \
+                            and 'drag' in block.properties \
                             and block.properties['drag'].value == 'false':
                                 bubble_coords.append(Coordinate(
                                     16*cx + x, 16*sy + y, 16*cz + z))
