@@ -582,6 +582,11 @@ ModelImporter:
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
+      name: brown_shulker_box
+    second: {fileID: 2100000, guid: 82bd91b3b3b49144ab5a06aca319e7ef, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
       name: bubble_coral
     second: {fileID: 2100000, guid: 02cb758add4d1264b8bbc17be81b300b, type: 2}
   - first:
@@ -867,6 +872,11 @@ ModelImporter:
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
+      name: coarse_dirt
+    second: {fileID: 2100000, guid: b06e25c3b3d12ce48a7c9de40a978375, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
       name: cobbled_deepslate
     second: {fileID: 2100000, guid: 6638c82c0a7b5fc429b92d91a05d155d, type: 2}
   - first:
@@ -964,6 +974,11 @@ ModelImporter:
       assembly: UnityEngine.CoreModule
       name: copper_ore
     second: {fileID: 2100000, guid: 46a7c629a8f1fb64281d319e7cf1599a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: copper_torch
+    second: {fileID: 2100000, guid: f6206fccd3b3bfd408fb6f2cc3b63b75, type: 2}
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
@@ -1192,6 +1207,11 @@ ModelImporter:
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
+      name: exposed_lightning_rod
+    second: {fileID: 2100000, guid: 14e54cd4f09f5b14e9c38eb4f9daafb8, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
       name: farmland
     second: {fileID: 2100000, guid: 6d8140f40b007a342b0d5fc502f5d9a5, type: 2}
   - first:
@@ -1204,6 +1224,11 @@ ModelImporter:
       assembly: UnityEngine.CoreModule
       name: fern
     second: {fileID: 2100000, guid: 6b4f12d9a3b0ed64a9bda17f24d55ab4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: fire_0
+    second: {fileID: 2100000, guid: 059e6c51db275f1438bae51e69f01ce5, type: 2}
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
@@ -1642,8 +1667,38 @@ ModelImporter:
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
+      name: mangrove_leaves
+    second: {fileID: 2100000, guid: 7cecb55a1aa24264a9c5430f13b2ec2f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: mangrove_log
+    second: {fileID: 2100000, guid: 599f057c7d2b060408500b7c1665e6a8, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: mangrove_log_top
+    second: {fileID: 2100000, guid: aadf0e2c07ea91e47abcc9594aa9fb30, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
       name: mangrove_planks
     second: {fileID: 2100000, guid: 6d139cc8a2e640e4db10fa479f83a7de, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: mangrove_propagule_hanging
+    second: {fileID: 2100000, guid: 40f06f7aa97efc648bd2af105a9cbc7b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: mangrove_roots_side
+    second: {fileID: 2100000, guid: 2961aba8b21582843917ac4d84dc76f4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: mangrove_roots_top
+    second: {fileID: 2100000, guid: 186dee3278d0c3845893e22d940edbc0, type: 2}
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
@@ -1692,6 +1747,16 @@ ModelImporter:
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
+      name: muddy_mangrove_roots_side
+    second: {fileID: 2100000, guid: 6af49e0d609deef40920828b94f59818, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: muddy_mangrove_roots_top
+    second: {fileID: 2100000, guid: 2535cf3cd52f5c247b1178ad9543541b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
       name: mushroom_block_inside
     second: {fileID: 2100000, guid: 799fec0a9c41fc84e9cdb787c92bd328, type: 2}
   - first:
@@ -1714,6 +1779,11 @@ ModelImporter:
       assembly: UnityEngine.CoreModule
       name: nether_wart_stage1
     second: {fileID: 2100000, guid: 63e9d0947e16a69458b06b740f3e6a75, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: nether_wart_stage2
+    second: {fileID: 2100000, guid: 46df7a9b29c541b48aeb5b604906754b, type: 2}
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
@@ -1789,6 +1859,11 @@ ModelImporter:
       assembly: UnityEngine.CoreModule
       name: orange_glazed_terracotta
     second: {fileID: 2100000, guid: 127ac79dac79f264896ba2dd99d1c8c7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: orange_poplar_leaves
+    second: {fileID: 2100000, guid: 62f40109b1c670148b723188b2b9e960, type: 2}
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
@@ -2029,6 +2104,16 @@ ModelImporter:
       assembly: UnityEngine.CoreModule
       name: polished_granite
     second: {fileID: 2100000, guid: c16886751eead824d87a7cb8f2339d9d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: poplar_log
+    second: {fileID: 2100000, guid: 64d3e4a0a5f24d6488fa6fa6c89ae6a4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: poplar_log_top
+    second: {fileID: 2100000, guid: 8aa1ae54b6b05d34fb49c8bd8e677ced, type: 2}
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
@@ -2314,6 +2399,11 @@ ModelImporter:
       assembly: UnityEngine.CoreModule
       name: shulker_side_blue
     second: {fileID: 2100000, guid: f920b14c2197d324c86be9f92a0134ea, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: shulker_side_brown
+    second: {fileID: 2100000, guid: d900ed002fcb6ef419b9a2deec87d706, type: 2}
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
