@@ -37,6 +37,26 @@ ModelImporter:
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
+      name: MWO_decorated_pot_base1
+    second: {fileID: 2100000, guid: 3c59856cd4120544787d2aaf7c3b2c7d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MWO_decorated_pot_base2
+    second: {fileID: 2100000, guid: b1527ab58594ac84aab7f362d84e71c1, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MWO_decorated_pot_base3
+    second: {fileID: 2100000, guid: 819d9906b202a48469427523abfbec07, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MWO_decorated_pot_base4
+    second: {fileID: 2100000, guid: 525f806311276c449bbc56679ae10f55, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
       name: MWO_double_chest_back_left
     second: {fileID: 2100000, guid: c77eeb29b02c9a64caeaefbd85dedb95, type: 2}
   - first:
@@ -152,6 +172,56 @@ ModelImporter:
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
+      name: MWO_shulker_side_blue
+    second: {fileID: 2100000, guid: 612febf0bbac8cd4580dde986c8c8aa6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MWO_shulker_side_brown
+    second: {fileID: 2100000, guid: f33c8c0be6cc6324ca68e13f725d81b1, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MWO_shulker_side_green
+    second: {fileID: 2100000, guid: 0eb327cb8cfb31b4ebd928e0ee4f994d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MWO_shulker_side_light_gray
+    second: {fileID: 2100000, guid: f2167b6715c1ba948bda893e3c97d1d1, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MWO_shulker_side_lime
+    second: {fileID: 2100000, guid: bd6380aabfc17314094ab0cd0b5925f1, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MWO_shulker_side_orange
+    second: {fileID: 2100000, guid: 38589bf72e5763448a123776aabfa1f5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MWO_shulker_side_pink
+    second: {fileID: 2100000, guid: 4ceb1b40c38555841925e466827c3cc2, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MWO_shulker_side_red
+    second: {fileID: 2100000, guid: 23a451f0811709241bdc75e45b2fc986, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MWO_shulker_side_white
+    second: {fileID: 2100000, guid: c8f2c571813c05c4db64df9e3d6adc41, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MWO_shulker_side_yellow
+    second: {fileID: 2100000, guid: 61de8eb6d63af8742bb0a50a2b52134b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
       name: MWO_spruce_shelf_back
     second: {fileID: 2100000, guid: dda41161f84c5dc47afe47dbfca0b3d8, type: 2}
   - first:
@@ -237,6 +307,11 @@ ModelImporter:
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
+      name: acacia_sign
+    second: {fileID: 2100000, guid: 670947cd000733d4180b1d01426baced, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
       name: acacia_trapdoor
     second: {fileID: 2100000, guid: bbc19f8aad5ac5e44b711c7ac38f9ab1, type: 2}
   - first:
@@ -312,6 +387,11 @@ ModelImporter:
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
+      name: bamboo_sign
+    second: {fileID: 2100000, guid: 26e9d2daa4ef61443933df56aaeecde8, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
       name: bamboo_singleleaf
     second: {fileID: 2100000, guid: a74b62f5bdbc523429dbbbcd6b27a094, type: 2}
   - first:
@@ -344,6 +424,16 @@ ModelImporter:
       assembly: UnityEngine.CoreModule
       name: beacon
     second: {fileID: 2100000, guid: 6c99225c48865b442b1e7e67852c79d1, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: bed_down
+    second: {fileID: 2100000, guid: 04b08d16719548046a43b3d2c9743fa6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: bed_head_north
+    second: {fileID: 2100000, guid: 90c7e6ea140fe964f986af324f328498, type: 2}
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
@@ -452,8 +542,48 @@ ModelImporter:
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
+      name: birch_sign
+    second: {fileID: 2100000, guid: e82b2d2955db09346b613a2993076091, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
       name: birch_trapdoor
     second: {fileID: 2100000, guid: a05dcec95a5674248b98c2e6aaf613b8, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: black_bed_foot_east
+    second: {fileID: 2100000, guid: f5b92e41f56ee584abecc9c27a7eae3d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: black_bed_foot_south
+    second: {fileID: 2100000, guid: 194d0f6b55bc0e54f9e5d321099e69fc, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: black_bed_foot_up
+    second: {fileID: 2100000, guid: dce2f5e1905a1e541b7f9178d48bf7fb, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: black_bed_foot_west
+    second: {fileID: 2100000, guid: cffd8ea946f55224bb44f1c1e5ac54ce, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: black_bed_head_east
+    second: {fileID: 2100000, guid: a50439990474f8f4fa4cf2d9b470a36d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: black_bed_head_up
+    second: {fileID: 2100000, guid: 18a3870fb7bde6d49bc218a4a150e04f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: black_bed_head_west
+    second: {fileID: 2100000, guid: 614a0499583fc3c4ab94dfdb7fbfbd52, type: 2}
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
@@ -499,6 +629,41 @@ ModelImporter:
       assembly: UnityEngine.CoreModule
       name: blast_furnace_top
     second: {fileID: 2100000, guid: 56e78f2016632014c88d34e411e959fb, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: blue_bed_foot_east
+    second: {fileID: 2100000, guid: 5d2fdce41e4f0e3459c150caee5f83ed, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: blue_bed_foot_south
+    second: {fileID: 2100000, guid: 2d36fc0ad6de26d4db4f0210e6b2c390, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: blue_bed_foot_up
+    second: {fileID: 2100000, guid: ebbdae59e9a3de04fb199a5138f7267a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: blue_bed_foot_west
+    second: {fileID: 2100000, guid: 079b9ccb5cc9a5f468b29f60215c3791, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: blue_bed_head_east
+    second: {fileID: 2100000, guid: 035e7122eb16389408e4075837385f26, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: blue_bed_head_up
+    second: {fileID: 2100000, guid: e753085b516c21043be7ae83b583d8a5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: blue_bed_head_west
+    second: {fileID: 2100000, guid: 1fd7e8baeee6c054ea192f9cd615942e, type: 2}
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
@@ -574,6 +739,41 @@ ModelImporter:
       assembly: UnityEngine.CoreModule
       name: bricks
     second: {fileID: 2100000, guid: b86f1db9094dea448a45649d08a0b993, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: brown_bed_foot_east
+    second: {fileID: 2100000, guid: 27244b7795f4285459ac1ff73d00614a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: brown_bed_foot_south
+    second: {fileID: 2100000, guid: 71479332a94b82e408eb217062aa75bb, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: brown_bed_foot_up
+    second: {fileID: 2100000, guid: 1655f53bab22c7d4c99921960f3a58dd, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: brown_bed_foot_west
+    second: {fileID: 2100000, guid: 85f89fc984e060948858e908273d8f78, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: brown_bed_head_east
+    second: {fileID: 2100000, guid: d54185ba70d571a4cbcec856caf1f5ee, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: brown_bed_head_up
+    second: {fileID: 2100000, guid: 9384817dd3ecbee40a699371cf51a861, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: brown_bed_head_west
+    second: {fileID: 2100000, guid: cb4cd4db92f190842872c82a8aef1f1b, type: 2}
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
@@ -792,6 +992,11 @@ ModelImporter:
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
+      name: cherry_sign
+    second: {fileID: 2100000, guid: 87251a5658a1c8d4f9681176e1471c74, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
       name: cherry_trapdoor
     second: {fileID: 2100000, guid: d55a32ad4f5566a40b71a371282980a6, type: 2}
   - first:
@@ -857,6 +1062,11 @@ ModelImporter:
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
+      name: cinnabar
+    second: {fileID: 2100000, guid: 4d4795978569cd44589245619bee77be, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
       name: clay
     second: {fileID: 2100000, guid: 75795a0ff94674e45ac809189807b7b6, type: 2}
   - first:
@@ -909,6 +1119,11 @@ ModelImporter:
       assembly: UnityEngine.CoreModule
       name: composter_compost
     second: {fileID: 2100000, guid: fde7c80f2220b004d8cbbb687e442cb7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: composter_ready
+    second: {fileID: 2100000, guid: bd1f615a05cb59541a3c08fc1bfb9102, type: 2}
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
@@ -1074,6 +1289,11 @@ ModelImporter:
       assembly: UnityEngine.CoreModule
       name: dark_oak_sapling
     second: {fileID: 2100000, guid: 9391b51d2203a704aa0d7742626da894, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: dark_oak_sign
+    second: {fileID: 2100000, guid: 82a6066b37b90f24899b1e1f7f9e8fd1, type: 2}
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
@@ -1362,6 +1582,41 @@ ModelImporter:
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
+      name: gray_bed_foot_east
+    second: {fileID: 2100000, guid: d6c125699ed7abd4b9c3251da6a9111e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: gray_bed_foot_south
+    second: {fileID: 2100000, guid: 51f8fdc510c97f54ab1888ade9459a04, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: gray_bed_foot_up
+    second: {fileID: 2100000, guid: 544ac0eda76de5a43adfe1ad75829a46, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: gray_bed_foot_west
+    second: {fileID: 2100000, guid: 5e61536f5883bc546bbc551b2ed459c7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: gray_bed_head_east
+    second: {fileID: 2100000, guid: c0f0d895d5efc3941b03dd5e319c5dd0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: gray_bed_head_up
+    second: {fileID: 2100000, guid: 44ffb21b0efafc54faadafbfc4ea9a70, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: gray_bed_head_west
+    second: {fileID: 2100000, guid: 65536fec6261e8b4489503f2bdd99ded, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
       name: gray_glazed_terracotta
     second: {fileID: 2100000, guid: 0fbbbce12032454428980e9c6ad02e43, type: 2}
   - first:
@@ -1502,6 +1757,11 @@ ModelImporter:
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
+      name: jungle_sign
+    second: {fileID: 2100000, guid: 0aa783ab2a428214eaaf079c1e150bef, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
       name: kelp
     second: {fileID: 2100000, guid: 52f261cb0056ba14299fdc2b6276a2f8, type: 2}
   - first:
@@ -1584,6 +1844,46 @@ ModelImporter:
       assembly: UnityEngine.CoreModule
       name: light_blue_stained_glass
     second: {fileID: 2100000, guid: 48b41cb432c5c0349b399b17105c2a24, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: light_gray_bed_foot_east
+    second: {fileID: 2100000, guid: c1b1488f6e3e38644b33306db2ca3b4c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: light_gray_bed_foot_south
+    second: {fileID: 2100000, guid: ede6a829bc5e69b4dbd44c70ca5452f1, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: light_gray_bed_foot_up
+    second: {fileID: 2100000, guid: 897480a5674c9254ea23105faf6f4520, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: light_gray_bed_foot_west
+    second: {fileID: 2100000, guid: e71b918c78c5e3141965721c8ade888e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: light_gray_bed_head_east
+    second: {fileID: 2100000, guid: 8a13aefe2a639c741ab16aad812e540d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: light_gray_bed_head_up
+    second: {fileID: 2100000, guid: 448dfae1a7ee0474d87cfdbd09c9e61e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: light_gray_bed_head_west
+    second: {fileID: 2100000, guid: ed03943939e4e694a854f0d03a30bb20, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: light_gray_glazed_terracotta
+    second: {fileID: 2100000, guid: f58bccae24ddec94cbebdbcfc8cdc896, type: 2}
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
@@ -1822,6 +2122,11 @@ ModelImporter:
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
+      name: oak_sign
+    second: {fileID: 2100000, guid: 967f6375840f6f343a67e6a0f299ceb3, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
       name: oak_trapdoor
     second: {fileID: 2100000, guid: afdab06f49b7b0a428a2d7bb1fd16417, type: 2}
   - first:
@@ -1864,6 +2169,11 @@ ModelImporter:
       assembly: UnityEngine.CoreModule
       name: orange_poplar_leaves
     second: {fileID: 2100000, guid: 62f40109b1c670148b723188b2b9e960, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: orange_shulker_box
+    second: {fileID: 2100000, guid: 9fa332b55d6055644b42d1a386673cab, type: 2}
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
@@ -1917,6 +2227,11 @@ ModelImporter:
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
+      name: oxidized_copper_lantern
+    second: {fileID: 2100000, guid: 707039e3855955a488b61087c52b2025, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
       name: oxidized_copper_trapdoor
     second: {fileID: 2100000, guid: 9d2eb1a7b908ac141990aa4d0bf849de, type: 2}
   - first:
@@ -1942,6 +2257,21 @@ ModelImporter:
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
+      name: pale_oak_leaves
+    second: {fileID: 2100000, guid: 3aeb24878534dd543aeefc563e0659a9, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: pale_oak_log
+    second: {fileID: 2100000, guid: 512691bc6882c8c4aa35b128926d2888, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: pale_oak_log_top
+    second: {fileID: 2100000, guid: 13b7209e7a6bf414f8af80c0602c7483, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
       name: pale_oak_planks
     second: {fileID: 2100000, guid: ea50538937e275d40a383cdae8ba2d54, type: 2}
   - first:
@@ -1962,6 +2292,41 @@ ModelImporter:
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
+      name: pink_bed_foot_east
+    second: {fileID: 2100000, guid: e797bc6614321104c89a634ffa5b9f5c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: pink_bed_foot_south
+    second: {fileID: 2100000, guid: 04614d9f36ccd3048a53b205e0383ce9, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: pink_bed_foot_up
+    second: {fileID: 2100000, guid: ba10adc95b8d44249987d23504d97fe3, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: pink_bed_foot_west
+    second: {fileID: 2100000, guid: 088046b1f92be7b45a52a223d8eb4a63, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: pink_bed_head_east
+    second: {fileID: 2100000, guid: ddf77e6970d8ad945bd1f4410efbe981, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: pink_bed_head_up
+    second: {fileID: 2100000, guid: 0cc378c504d24ab4fa128afab5074728, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: pink_bed_head_west
+    second: {fileID: 2100000, guid: 3e58800b9ac6c1047b272bfc738dd4bf, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
       name: pink_glazed_terracotta
     second: {fileID: 2100000, guid: 4d4ce4d69d3550a449efb0d8e02db187, type: 2}
   - first:
@@ -1974,6 +2339,11 @@ ModelImporter:
       assembly: UnityEngine.CoreModule
       name: pink_petals_stem
     second: {fileID: 2100000, guid: af581cfd5f11641458a75e49828b0ad9, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: pink_shulker_box
+    second: {fileID: 2100000, guid: ff3b7c718e9bd8d408046540871354b8, type: 2}
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
@@ -2117,6 +2487,11 @@ ModelImporter:
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
+      name: poplar_planks
+    second: {fileID: 2100000, guid: c842849c4856a2341b8a3f56e3b92d00, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
       name: poppy
     second: {fileID: 2100000, guid: a37ae54d884567c489941ea9e69be75d, type: 2}
   - first:
@@ -2124,6 +2499,11 @@ ModelImporter:
       assembly: UnityEngine.CoreModule
       name: potatoes_stage3
     second: {fileID: 2100000, guid: 86b9197f57535bc4a9d72cdbeb6a1109, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: potent_sulfur
+    second: {fileID: 2100000, guid: 40b1b3cc794accc4a90c9291d5cd9570, type: 2}
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
@@ -2172,6 +2552,41 @@ ModelImporter:
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
+      name: purple_bed_foot_east
+    second: {fileID: 2100000, guid: 85d7557af44d14849b760a669375f589, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: purple_bed_foot_south
+    second: {fileID: 2100000, guid: f188bf6faf223e443957864ebfb7fb4d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: purple_bed_foot_up
+    second: {fileID: 2100000, guid: 0cad63a8d46078746a939f191629fb2d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: purple_bed_foot_west
+    second: {fileID: 2100000, guid: ba5e85c8dd486af47ab3298195001090, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: purple_bed_head_east
+    second: {fileID: 2100000, guid: de8aba4b50d06cf4faf37c9ce93847b5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: purple_bed_head_up
+    second: {fileID: 2100000, guid: 1536cc0f760022942be9ecca062f1432, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: purple_bed_head_west
+    second: {fileID: 2100000, guid: e30c5d234a994b046885c0d0c6a90bd8, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
       name: purple_glazed_terracotta
     second: {fileID: 2100000, guid: e553aa93b7bd3c94dac016ec0ed0ef84, type: 2}
   - first:
@@ -2217,6 +2632,16 @@ ModelImporter:
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
+      name: quartz_pillar_side
+    second: {fileID: 2100000, guid: 5ddc8ca9c1e6b014486938b86b59499c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: quartz_pillar_top
+    second: {fileID: 2100000, guid: 4cbc41dc3cc719848b8786b0f4b341d4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
       name: rail
     second: {fileID: 2100000, guid: 88d4d9bb5301abb4ebe8793c16b59cab, type: 2}
   - first:
@@ -2232,6 +2657,41 @@ ModelImporter:
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
+      name: red_bed_foot_east
+    second: {fileID: 2100000, guid: 3ba6deb8be1bb2644bc2233b3bcd7540, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: red_bed_foot_south
+    second: {fileID: 2100000, guid: 9e0d1b2e90aa6424db801517952fec88, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: red_bed_foot_up
+    second: {fileID: 2100000, guid: aaab5b78f88b1ae4d9bed4fdc5fca8d7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: red_bed_foot_west
+    second: {fileID: 2100000, guid: 1f8fc5a42dfd7da4ab8173cb27a90c1b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: red_bed_head_east
+    second: {fileID: 2100000, guid: 2a8d66b6698b7004d8959ed917477168, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: red_bed_head_up
+    second: {fileID: 2100000, guid: 5eaf88fd8b2c01b429096de5f036f902, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: red_bed_head_west
+    second: {fileID: 2100000, guid: b664e9f0be71a4f43a1f36d76ec10a05, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
       name: red_concrete
     second: {fileID: 2100000, guid: 295c03bb57e550f42b7035002101e4ff, type: 2}
   - first:
@@ -2244,6 +2704,11 @@ ModelImporter:
       assembly: UnityEngine.CoreModule
       name: red_mushroom_block
     second: {fileID: 2100000, guid: f4915ef4be4766641bdfa8db6380a091, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: red_poplar_leaves
+    second: {fileID: 2100000, guid: dece9677f5ba07347a8ef0b6ab2c239f, type: 2}
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
@@ -2379,6 +2844,16 @@ ModelImporter:
       assembly: UnityEngine.CoreModule
       name: sea_pickle
     second: {fileID: 2100000, guid: d08e7b010fefb594a8387ed368211e8f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: seagrass
+    second: {fileID: 2100000, guid: 61e765371dedd97458f77991fd574498, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: shelf_mushroom_stage0
+    second: {fileID: 2100000, guid: 8de9cea32ca5bc74696d16f5fa3c6b01, type: 2}
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
@@ -2532,6 +3007,11 @@ ModelImporter:
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
+      name: spruce_hanging_sign
+    second: {fileID: 2100000, guid: 7f6d6f3730e246b4f8b6883099e594f0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
       name: spruce_leaves
     second: {fileID: 2100000, guid: 812d807cf801f7941a09413fc3270f58, type: 2}
   - first:
@@ -2554,6 +3034,11 @@ ModelImporter:
       assembly: UnityEngine.CoreModule
       name: spruce_sapling
     second: {fileID: 2100000, guid: e40c175c0f6cdb04a9eb75acb27553e0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: spruce_sign
+    second: {fileID: 2100000, guid: e9498a156d9af5e4abb80753cff3e564, type: 2}
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
@@ -2644,6 +3129,56 @@ ModelImporter:
       assembly: UnityEngine.CoreModule
       name: sugar_cane
     second: {fileID: 2100000, guid: 790680ec469ebd548bc4d1ad943bbee2, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: sulfur
+    second: {fileID: 2100000, guid: 127b61972320b3343a85fcc70357a232, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: sulfur_spike_down_base
+    second: {fileID: 2100000, guid: 45abb7eb3d43b704683300f69d968f72, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: sulfur_spike_down_frustum
+    second: {fileID: 2100000, guid: 7d77a6120402c1a46b98d2532566a1fa, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: sulfur_spike_down_tip
+    second: {fileID: 2100000, guid: d6af41d054f079c48b268714d15d64a1, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: sulfur_spike_down_tip_merge
+    second: {fileID: 2100000, guid: 59c598fea2f8d79418babd1acfdbc5e5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: sulfur_spike_up_base
+    second: {fileID: 2100000, guid: 2f5296149c0fba347949fd5f4c067d7c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: sulfur_spike_up_frustum
+    second: {fileID: 2100000, guid: 60661ccfe3549da49a12d388edc08181, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: sulfur_spike_up_middle
+    second: {fileID: 2100000, guid: 598797c999ab6a54ba24ca7e79bba18d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: sulfur_spike_up_tip
+    second: {fileID: 2100000, guid: acaf72969e3cacc438718f7b6f744acf, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: sulfur_spike_up_tip_merge
+    second: {fileID: 2100000, guid: 21f18457953ccee41b835f49116b7012, type: 2}
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
@@ -2757,6 +3292,11 @@ ModelImporter:
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
+      name: warped_sign
+    second: {fileID: 2100000, guid: 81f177195166aec48b0a7c889c406e40, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
       name: warped_wart_block
     second: {fileID: 2100000, guid: fcc514447dc7de84097465dcf36c4875, type: 2}
   - first:
@@ -2847,6 +3387,41 @@ ModelImporter:
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
+      name: white_bed_foot_east
+    second: {fileID: 2100000, guid: 4cbec720f8cd4d446b7e83fdab923ae4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: white_bed_foot_south
+    second: {fileID: 2100000, guid: 02b6231c2aa8e7746b23576c6321467a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: white_bed_foot_up
+    second: {fileID: 2100000, guid: a33c001342952bf41b41a117588b2bec, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: white_bed_foot_west
+    second: {fileID: 2100000, guid: 2a67650b70fa6414fa4c7bf53b6c2993, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: white_bed_head_east
+    second: {fileID: 2100000, guid: 61dba16b913baa140975b88da60a12e2, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: white_bed_head_up
+    second: {fileID: 2100000, guid: 1a4906cd7e121a944aee960a5978db47, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: white_bed_head_west
+    second: {fileID: 2100000, guid: 9ca1fad6eb35f3d45b9d711d24fa71ce, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
       name: white_concrete
     second: {fileID: 2100000, guid: e26b4c956a532eb4e84a709f97935ae4, type: 2}
   - first:
@@ -2884,6 +3459,51 @@ ModelImporter:
       assembly: UnityEngine.CoreModule
       name: wildflowers_stem
     second: {fileID: 2100000, guid: 09926f5dd27e5784ea56691de0eb06d3, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: yellow_bed_foot_east
+    second: {fileID: 2100000, guid: f48ba4b4b5fdebd47abf5e0a69cda1d6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: yellow_bed_foot_south
+    second: {fileID: 2100000, guid: da9427d439bf95e49900758eea34efc8, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: yellow_bed_foot_up
+    second: {fileID: 2100000, guid: 4491159df04e02d41a5f3dbcca495191, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: yellow_bed_foot_west
+    second: {fileID: 2100000, guid: c67b6c469c7acb4428a8ac20e7b52f67, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: yellow_bed_head_east
+    second: {fileID: 2100000, guid: f48e7659ff83c4b44bcbe38710330191, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: yellow_bed_head_up
+    second: {fileID: 2100000, guid: 015201e9aa1156d47b9ef4eaa5067aff, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: yellow_bed_head_west
+    second: {fileID: 2100000, guid: 0ee79a3ea06f6f542b30cd205a4048b4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: yellow_poplar_leaves
+    second: {fileID: 2100000, guid: fc3c47eea61567349a99ec8dc8d68988, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: yellow_shulker_box
+    second: {fileID: 2100000, guid: 710d8fa00d2af93489441de4768a4c3e, type: 2}
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
